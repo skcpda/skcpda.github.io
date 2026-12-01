@@ -16,7 +16,7 @@
     <meta name="twitter:image" content="./img/priyank.jpg">
     <link rel="canonical" href="https://skcpda.github.io/resume.html">
     <link rel="icon" type="image/svg+xml" href="./img/favicon.svg?v=2">
-    <link rel="stylesheet" href="./styles.css?v=20261201-6">
+    <link rel="stylesheet" href="./styles.css?v=20261201-7">
     <script src="./site.js?v=20261201-5"></script>
 </head>
 <body>
@@ -41,12 +41,22 @@
     <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode"></button>
 </nav>
 <main class="main-content">
-    <div class="resume-container">
-        <h1>Curriculum Vitae</h1>
-        <p class="cv-intro">View the latest version of my curriculum vitae.</p>
-        <div class="cv-actions">
-            <a href="./docs/cv.pdf" target="_blank" rel="noopener noreferrer">Open CV ↗</a>
-            <a href="./docs/cv.pdf" download>Download PDF ↓</a>
+    <div class="resume-container resume-container--cv">
+        <div class="cv-header">
+            <div>
+                <h1>Curriculum Vitae</h1>
+                <p class="cv-intro">Latest CV — scroll below or download the PDF.</p>
+            </div>
+            <div class="cv-actions">
+                <a class="cv-download" href="./docs/cv.pdf" download="Priyank_Jayraj_CV.pdf">Download PDF ↓</a>
+                <a href="./docs/cv.pdf" target="_blank" rel="noopener noreferrer">Open ↗</a>
+            </div>
+        </div>
+        <div class="cv-viewer">
+            <object data="./docs/cv.pdf#view=FitH" type="application/pdf" aria-label="Curriculum Vitae PDF">
+                <iframe src="./docs/cv.pdf#view=FitH" title="Curriculum Vitae" loading="lazy"></iframe>
+            </object>
+            <p class="cv-fallback">If the preview doesn’t load, <a href="./docs/cv.pdf" download="Priyank_Jayraj_CV.pdf">download the PDF</a> or <a href="./docs/cv.pdf" target="_blank" rel="noopener noreferrer">open it in a new tab</a>.</p>
         </div>
         <footer class="site-footer">© 2026 Priyank Jayraj</footer>
     </div>
