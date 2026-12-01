@@ -1,127 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Research | Priyank Jayraj</title>
-  <meta name="description" content="Research by Priyank Jayraj: NavTree for long-document retrieval, exact unlearning after data curation, and Bandit-Quota for latency-budgeted retriever selection.">
-  <meta name="author" content="Priyank Jayraj">
-  <link rel="canonical" href="https://skcpda.github.io/research.html">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#0b1c16">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Research | Priyank Jayraj">
-  <meta property="og:description" content="NavTree, exact unlearning after data curation, and Bandit-Quota. Papers from Google Scholar.">
-  <meta property="og:url" content="https://skcpda.github.io/research.html">
-  <meta property="og:image" content="https://skcpda.github.io/assets/grove-banner.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyank Jayraj — Research</title>
+    <meta name="description" content="Research publications by Priyank Jayraj on information retrieval, unlearning, and latency-budgeted retrievers.">
+    <meta property="og:title" content="Priyank Jayraj — Research">
+    <meta property="og:description" content="Research publications by Priyank Jayraj on information retrieval, unlearning, and latency-budgeted retrievers.">
+    <meta property="og:image" content="./img/priyank.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://skcpda.github.io/research.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Priyank Jayraj — Research">
+    <meta name="twitter:description" content="Research publications by Priyank Jayraj on information retrieval, unlearning, and latency-budgeted retrievers.">
+    <meta name="twitter:image" content="./img/priyank.jpg">
+    <link rel="canonical" href="https://skcpda.github.io/research.html">
+    <link rel="icon" type="image/svg+xml" href="./img/favicon.svg?v=2">
+    <link rel="stylesheet" href="./styles.css?v=20261201-3">
+    <script src="./site.js?v=20261201-3"></script>
 </head>
 <body>
-  <canvas id="grove-dust" aria-hidden="true"></canvas>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">Priyank Jayraj</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
-      <nav id="site-nav" class="nav-links" aria-label="Primary">
-        <a href="index.html">Home</a><a href="about.html">About</a><a href="publications.html">Publications</a><a href="experience.html">Work</a><a href="blog.html">Blog</a><a class="nav-cta" href="assets/Priyank_Jayraj_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-      </nav>
+<nav class="sidenav" aria-label="Primary navigation">
+    <div class="nav-socials" aria-label="Social profiles">
+        <a href="https://www.linkedin.com/in/priyank-jayraj-4380b4178/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a>
+        <a href="https://github.com/skcpda" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+        <a href="https://scholar.google.com/citations?user=9L6XpCAAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 24a7 7 0 1 1 0-14 7 7 0 0 1 0 14zm0-24L0 9.5l4.838 3.35L12 18l7.162-5.15L24 9.5z"/></svg></a>
+        <a href="https://orcid.org/0009-0001-1670-1931" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm-4.548 5.77a1.276 1.276 0 1 1 0 2.552 1.276 1.276 0 0 1 0-2.552zm-.91 3.596h1.82v9.07H7.542zm3.76 0h4.12c2.78 0 4.49 1.61 4.49 4.05 0 2.54-1.87 4.15-4.7 4.15h-3.91zm1.82 1.55v6.1h1.96c1.86 0 2.96-.97 2.96-3.02 0-1.95-1.1-3.08-2.99-3.08z"/></svg></a>
     </div>
-  </header>
-  <figure class="hero hero--compact">
-    <img src="assets/grove-banner.jpg" alt="A dusk forest grove with kadamba trees, a river, and a peacock on the bank." width="1920" height="1080">
-  </figure>
-  <main id="main" class="journal">
-    <img class="grove-mark grove-mark--peacock" src="assets/peacock.svg" alt="">
-    <img class="grove-mark grove-mark--swan" src="assets/swan.svg" alt="">
-    <section class="entry">
-      <header class="entry-head">
-        <p class="idx">02</p>
-        <h2>Research</h2>
-      </header>
-      <p class="dek reveal">
-        Four problems, each with a hard constraint.
-        An oscillator you only observe through two of four channels.
-        Long documents where flat retrieval clusters in one region.
-        Training pipelines that drop near-duplicates and then have to forget a record exactly.
-        Retriever ensembles that miss the latency budget if every expert runs.
-        These are the recent papers on
-        <a href="https://scholar.google.com/citations?user=9L6XpCAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>.
-      </p>
-      <div class="note-grid note-grid--four">
-      <article class="note reveal" id="oscillators">
-        <p class="note-kicker">Bandits · oscillators</p>
-        <h3><a href="https://arxiv.org/abs/2611.27492" target="_blank" rel="noopener">Learning unknown oscillators</a></h3>
-        <p>
-          Each round the learner sees only two of four reward channels.
-          Committing to one fitted oscillator lets its greedy choices expose a frequency error,
-          so the controller refits only when that check fails and otherwise holds the longest block it can afford.
-        </p>
-        <p class="facts">arXiv:2611.27492 · 49 fits instead of 1,023 · 4.69x faster on matched timings</p>
-        <p><a href="https://arxiv.org/abs/2611.27492" target="_blank" rel="noopener">Paper</a></p>
-      </article>
-      <article class="note reveal reveal-2" id="navtree">
-        <p class="note-kicker">Long documents · retrieval</p>
-        <h3><a href="https://arxiv.org/abs/2610.06902" target="_blank" rel="noopener">NavTree</a></h3>
-        <p>
-          Summary trees for long-document QA are usually credited to the summaries.
-          NavTree keeps the tree and drops the language model at indexing:
-          a deterministic balanced segment tree over chunks, walked from the retrieved leaves,
-          emitting only raw chunks to the reader.
-        </p>
-        <p class="facts">arXiv:2610.06902 · zero language-model calls at indexing</p>
-        <p><a href="https://arxiv.org/abs/2610.06902" target="_blank" rel="noopener">Paper</a></p>
-      </article>
-      <article class="note reveal reveal-2" id="unlearning">
-        <p class="note-kicker">Unlearning · curation</p>
-        <h3><a href="https://arxiv.org/abs/2610.33426" target="_blank" rel="noopener">Exact unlearning after data curation</a></h3>
-        <p>
-          If earlier similar records block later ones, deleting a raw record can admit an example
-          that was excluded before. A limit on future deletions identifies which excluded records
-          can still enter training, and the training summary can be repaired to match a rebuild.
-        </p>
-        <p class="facts">arXiv:2610.33426 · 13,056 deletion-step checks on 1,001 AskUbuntu records</p>
-        <p><a href="https://arxiv.org/abs/2610.33426" target="_blank" rel="noopener">Paper</a></p>
-      </article>
-      <article class="note reveal reveal-3" id="bandit">
-        <p class="note-kicker">Latency · bandits</p>
-        <h3><a href="https://doi.org/10.1145/3799682.3839855" target="_blank" rel="noopener">Bandit-Quota</a></h3>
-        <p>
-          A training-free, per-query selector that picks a budgeted subset of dense retrievers
-          under a wall-clock cap. Linear Thompson sampling over a small query sketch,
-          with a cached fusion fallback when the budget would otherwise slip.
-        </p>
-        <p class="facts">CIKM 2026 · 2.4x to 9.3x faster than a 10-arm ensemble · nDCG@10 match or better on 6 of 7 BEIR datasets</p>
-        <p><a href="https://doi.org/10.1145/3799682.3839855" target="_blank" rel="noopener">Paper</a> · <a href="https://github.com/skcpda/bandit-quota">Code on GitHub</a></p>
-      </article>
-      </div>
-      <p class="continue"><a href="publications.html">Next: Publications →</a></p>
-    </section>
-  </main>
-  <footer class="site-footer" id="contact">
-    <div class="footer-copy">
-      <p class="kicker">Get in touch</p>
-      <h2>Happy to talk research, internships, or a well-posed retrieval problem.</h2>
-      <p>
-        <a href="mailto:jairajpriyank@gmail.com">jairajpriyank@gmail.com</a><br>
-        <a href="mailto:priyank.jayraj@pilani.bits-pilani.ac.in">priyank.jayraj@pilani.bits-pilani.ac.in</a>
-      </p>
-      <p class="footer-links">
-        <a href="https://github.com/skcpda">GitHub</a>
-        <a href="https://www.linkedin.com/in/priyank-jayraj-4380b4178/">LinkedIn</a>
-        <a href="https://orcid.org/0009-0001-1670-1931">ORCID</a>
-        <a href="https://scholar.google.com/citations?user=9L6XpCAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="assets/Priyank_Jayraj_Resume.pdf">Resume</a>
-      </p>
-      <p class="copyright">© <span id="year">2026</span> Priyank Jayraj</p>
+    <div class="navblock">
+        <div class="navblock_text">
+            <a href="./index.html">About</a>
+            <a href="./research.html" class="active">Research</a>
+            <a href="./resume.html">CV</a>
+            <a href="./blog.html">Writing</a>
+            <a href="./news.html">News</a>
+            <a href="./experience.html">Experience</a>
+            <a href="./travel.html">Travel</a>
+        </div>
     </div>
-  </footer>
-  <script src="script.js?v=10"></script>
+    <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode"></button>
+</nav>
+<main class="main-content">
+    <div class="research-container">
+        <h1>Research</h1>
+        <p>I work on information retrieval and applied ML systems that stay accurate under hard constraints: latency budgets, long documents, and exact forgetting after curation.</p>
+
+        <h2>Publications</h2>
+        <section class="publication-year" aria-labelledby="publications-2026">
+        <h3 id="publications-2026">2026</h3>
+        <article class="publication-item">
+            <img src="img/oscillators.png" alt="Learning Unknown Oscillators paper thumbnail" class="publication-image" loading="lazy" decoding="async">
+            <div class="publication-details">
+                <h4>Learning Unknown Oscillators From Bandit Feedback</h4>
+                <p class="publication-authors"><strong>Priyank Jayraj</strong>, <a href="https://www.bits-pilani.ac.in/pilani/poonam-goyal/" target="_blank" rel="noopener noreferrer">Poonam Goyal</a>, <a href="https://www.bits-pilani.ac.in/pilani/navneet-goyal/" target="_blank" rel="noopener noreferrer">Navneet Goyal</a></p>
+                <p class="publication-summary">Commit to one fitted oscillator, then refit only when its own choices expose the frequency error. 49 fits instead of 1,023, with a 4.69× speedup on matched timings.</p>
+                <div class="publication-badges">
+                    <span class="badge badge-venue">arXiv 2026</span>
+                </div>
+                <div class="publication-links">
+                    <a href="https://arxiv.org/abs/2611.27492" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+                    <a href="https://arxiv.org/pdf/2611.27492" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="publication-item">
+            <img src="img/bandit-quota.png" alt="Bandit-Quota paper thumbnail" class="publication-image" loading="lazy" decoding="async">
+            <div class="publication-details">
+                <h4>Bandit-Quota: Latency-Budgeted Multi-Retriever Selection via Contextual Thompson Sampling</h4>
+                <p class="publication-authors"><strong>Priyank Jayraj</strong>, <a href="https://www.bits-pilani.ac.in/pilani/poonam-goyal/" target="_blank" rel="noopener noreferrer">Poonam Goyal</a>, <a href="https://www.bits-pilani.ac.in/pilani/navneet-goyal/" target="_blank" rel="noopener noreferrer">Navneet Goyal</a></p>
+                <p class="publication-summary">A training-free, per-query selector that picks a budgeted subset of dense retrievers under a strict wall-clock cap. 2.4× to 9.3× faster than a full ensemble.</p>
+                <div class="publication-badges">
+                    <span class="badge badge-venue">CIKM 2026</span>
+                </div>
+                <div class="publication-links">
+                    <a href="https://doi.org/10.1145/3799682.3839855" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+                    <a href="https://github.com/skcpda/bandit-quota" target="_blank" rel="noopener noreferrer">Code ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="publication-item">
+            <img src="img/unlearning.png" alt="Exact Unlearning paper thumbnail" class="publication-image" loading="lazy" decoding="async">
+            <div class="publication-details">
+                <h4>Exact Unlearning After Data Curation</h4>
+                <p class="publication-authors"><strong>Priyank Jayraj</strong>, Devanshu Sahoo, Uday Mittal</p>
+                <p class="publication-summary">After near-duplicates have already been dropped, a deletion can admit a record that was excluded. The retention contract says which ones must still be kept.</p>
+                <div class="publication-badges">
+                    <span class="badge badge-venue">arXiv 2026</span>
+                </div>
+                <div class="publication-links">
+                    <a href="https://arxiv.org/abs/2610.33426" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+                    <a href="https://arxiv.org/pdf/2610.33426" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="publication-item">
+            <img src="img/navtree.png" alt="NavTree paper thumbnail" class="publication-image" loading="lazy" decoding="async">
+            <div class="publication-details">
+                <h4>Tree Navigation Without LLM Summaries: A Matched-Cost Study of Hierarchical Retrieval for Long-Document QA</h4>
+                <p class="publication-authors"><strong>Priyank Jayraj</strong>, <a href="https://www.bits-pilani.ac.in/pilani/poonam-goyal/" target="_blank" rel="noopener noreferrer">Poonam Goyal</a>, <a href="https://www.bits-pilani.ac.in/pilani/navneet-goyal/" target="_blank" rel="noopener noreferrer">Navneet Goyal</a></p>
+                <p class="publication-summary">NavTree keeps the tree and drops the language model at indexing: a deterministic balanced segment tree walked from retrieved leaves, emitting only raw chunks.</p>
+                <div class="publication-badges">
+                    <span class="badge badge-venue">arXiv 2026</span>
+                </div>
+                <div class="publication-links">
+                    <a href="https://arxiv.org/abs/2610.06902" target="_blank" rel="noopener noreferrer">Paper ↗</a>
+                    <a href="https://arxiv.org/pdf/2610.06902" target="_blank" rel="noopener noreferrer">PDF ↗</a>
+                </div>
+            </div>
+        </article>
+        </section>
+
+        <section class="publication-year" aria-labelledby="publications-2018">
+        <h3 id="publications-2018">2018</h3>
+        <article class="publication-item">
+            <img src="img/fem.png" alt="Finite element study thumbnail" class="publication-image" loading="lazy" decoding="async">
+            <div class="publication-details">
+                <h4>Comparative Studies of Series and Parallel Analysis of 1D Finite Element Problem</h4>
+                <p class="publication-authors"><strong>Priyank Jayraj</strong></p>
+                <p class="publication-summary">Earlier work on series versus parallel analysis for a one-dimensional finite-element problem.</p>
+                <div class="publication-badges">
+                    <span class="badge badge-venue">2018</span>
+                </div>
+                <div class="publication-links">
+                    <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=9L6XpCAAAAAJ&amp;citation_for_view=9L6XpCAAAAAJ:u5HHmVD_uO8C" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+                </div>
+            </div>
+        </article>
+        </section>
+
+        <h2>Also</h2>
+        <p class="reviewer-note">Teaching Assistant for NLP, Generative AI, and Advanced Algorithms at <strong>BITS Pilani</strong> · Codeforces <strong>1813</strong> · CodeChef <strong>2051</strong> · ACM ICPC contestant.</p>
+        <footer class="site-footer">© 2026 Priyank Jayraj</footer>
+    </div>
+</main>
+
 </body>
 </html>
